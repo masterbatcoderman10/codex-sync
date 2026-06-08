@@ -1,0 +1,5 @@
+target/
+Cargo.lock
+.codex-sync-test/
+*.log
+.DS_Store
